@@ -1,4 +1,4 @@
-# The distributed inference layer for AI
+# The distributed inference layer for local models
 [Aquaduck](https://aquaduck.ai) is an inference runtime helping developers and organizations serve local models on the hardware they already own.
 
 - [Aquaduck CLI](https://aquaduck.ai/download)
